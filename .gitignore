@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+workspace/*.sqlite3
+workspace/projects/*
+workspace/logs/*
+workspace/artifacts/*
+!workspace/projects/.gitkeep
+!workspace/logs/.gitkeep
+!workspace/artifacts/.gitkeep
+!workspace/global_skills/
+!workspace/global_skills/.gitkeep
